@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hi there, I'm Akila Subasinghe 👋
 
-<!--
-**akilasubasingheBI/akilasubasingheBI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Analyst focused on **Power BI**, **SQL**, **Advanced Excel**, **Business Intelligence**, and **Data Visualization**, with experience building practical calculation and reporting tools.
 
-Here are some ideas to get you started:
+#### 🛠️ Core Tools & Skills
+- **BI & Visualization:** Power BI, Data Visualization, Dashboarding
+- **Data & Querying:** SQL, Data Modeling, Data Analysis
+- **Spreadsheets & Automation:** Advanced Excel, Google Sheets, Google Apps Script
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 📌 Featured Projects
+- **[Master-Production-Bom-Yield-Calculation](https://github.com/akilasubasingheBI/Master-Production-Bom-Yield-Calculation)** – Production BOM and yield calculation workflow.
+- **[portion-yield-calculator](https://github.com/akilasubasingheBI/portion-yield-calculator)** – Master Production BOM & Portion Yield Calculator.
+
+#### 📫 Connect With Me
+- **Email:** akilasubasinghe01@gmail.com
+- **Location:** Sri Lanka
