@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="Four roles">
+<defs><linearGradient id="c0" x1="0" x2="1"><stop offset="0" stop-color="#FBBF24"/><stop offset="1" stop-color="#FBBF24" stop-opacity=".15"/></linearGradient><linearGradient id="c1" x1="0" x2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#22D3EE" stop-opacity=".15"/></linearGradient><linearGradient id="c2" x1="0" x2="1"><stop offset="0" stop-color="#8B5CF6"/><stop offset="1" stop-color="#8B5CF6" stop-opacity=".15"/></linearGradient><linearGradient id="c3" x1="0" x2="1"><stop offset="0" stop-color="#34D399"/><stop offset="1" stop-color="#34D399" stop-opacity=".15"/></linearGradient></defs>
+<g transform="translate(0,0)">
+<rect x="1" y="1" width="279" height="248" rx="18" fill="#111827" stroke="#FBBF24" stroke-opacity=".35"/>
+<rect x="1" y="1" width="279" height="5" rx="3" fill="url(#c0)"><animate attributeName="opacity" values=".4;1;.4" dur="3.0s" repeatCount="indefinite"/></rect>
+<circle cx="52" cy="62" r="28" fill="#FBBF24" fill-opacity=".14"/>
+<circle cx="52" cy="62" r="28" fill="none" stroke="#FBBF24" stroke-opacity=".6"><animate attributeName="r" values="28;33;28" dur="3.0s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".6;0;.6" dur="3.0s" repeatCount="indefinite"/></circle>
+<text x="52" y="72" text-anchor="middle" font-size="26">&#128176;</text>
+<text x="92" y="68" font-family="'Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif" font-size="17" font-weight="700" fill="#FBBF24" letter-spacing="1.5">FINANCE ANALYST</text>
+<text x="30" y="135" font-family="'Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif" font-size="15" fill="#CBD5E1"><tspan fill="#FBBF24">&#9656;</tspan> Costing, margins, variance</text>
+<text x="30" y="165" font-family="'Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif" font-size="15" fill="#CBD5E1"><tspan fill="#FBBF24">&#9656;</tspan> BOM &amp; yield cost models</text>
+<text x="30" y="195" font-family="'Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif" font-size="15" fill="#CBD5E1"><tspan fill="#FBBF24">&#9656;</tspan> Financial reporting</text>
+</g>
+<g transform="translate(306,0)">
+<rect x="1" y="1" width="279" height="248" rx="18" fill="#111827" stroke="#22D3EE" stroke-opacity=".35"/>
+<rect x="1" y="1" width="279" height="5" rx="3" fill="url(#c1)"><animate attributeName="opacity" values=".4;1;.4" dur="3.5s" repeatCount="indefinite"/></rect>
+<circle cx="52" cy="62" r="28" fill="#22D3EE" fill-opacity=".14"/>
+<circle cx="52" cy="62" r="28" fill="none" stroke="#22D3EE" stroke-opacity=".6"><animate attributeName="r" values="28;33;28" dur="3.5s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".6;0;.6" dur="3.5s" repeatCount="indefinite"/></circle>
+<text x="52" y="72" text-anchor="middle" font-size="26">&#128202;</text>
+<text x="92" y="68" font-family="'Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif" font-size="17" font-weight="700" fill="#22D3EE" letter-spacing="1.5">DATA ANALYST</text>
+<text x="30" y="135" font-family="'Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif" font-size="15" fill="#CBD5E1"><tspan fill="#22D3EE">&#9656;</tspan> Cleaning &amp; exploration</text>
+<text x="30" y="165" font-family="'Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif" font-size="15" fill="#CBD5E1"><tspan fill="#22D3EE">&#9656;</tspan> KPI dashboards</text>
+<text x="30" y="195" font-family="'Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif" font-size="15" fill="#CBD5E1"><tspan fill="#22D3EE">&#9656;</tspan> Ad-hoc SQL &amp; Python analysis</text>
+</g>
+<g transform="translate(612,0)">
+<rect x="1" y="1" width="279" height="248" rx="18" fill="#111827" stroke="#8B5CF6" stroke-opacity=".35"/>
+<rect x="1" y="1" width="279" height="5" rx="3" fill="url(#c2)"><animate attributeName="opacity" values=".4;1;.4" dur="4.0s" repeatCount="indefinite"/></rect>
+<circle cx="52" cy="62" r="28" fill="#8B5CF6" fill-opacity=".14"/>
+<circle cx="52" cy="62" r="28" fill="none" stroke="#8B5CF6" stroke-opacity=".6"><animate attributeName="r" values="28;33;28" dur="4.0s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".6;0;.6" dur="4.0s" repeatCount="indefinite"/></circle>
+<text x="52" y="72" text-anchor="middle" font-size="26">&#129517;</text>
+<text x="92" y="68" font-family="'Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif" font-size="17" font-weight="700" fill="#8B5CF6" letter-spacing="1.5">BUSINESS ANALYST</text>
+<text x="30" y="135" font-family="'Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif" font-size="15" fill="#CBD5E1"><tspan fill="#8B5CF6">&#9656;</tspan> Metrics &amp; requirements</text>
+<text x="30" y="165" font-family="'Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif" font-size="15" fill="#CBD5E1"><tspan fill="#8B5CF6">&#9656;</tspan> Process improvement</text>
+<text x="30" y="195" font-family="'Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif" font-size="15" fill="#CBD5E1"><tspan fill="#8B5CF6">&#9656;</tspan> Stakeholder reporting</text>
+</g>
+<g transform="translate(918,0)">
+<rect x="1" y="1" width="279" height="248" rx="18" fill="#111827" stroke="#34D399" stroke-opacity=".35"/>
+<rect x="1" y="1" width="279" height="5" rx="3" fill="url(#c3)"><animate attributeName="opacity" values=".4;1;.4" dur="4.5s" repeatCount="indefinite"/></rect>
+<circle cx="52" cy="62" r="28" fill="#34D399" fill-opacity=".14"/>
+<circle cx="52" cy="62" r="28" fill="none" stroke="#34D399" stroke-opacity=".6"><animate attributeName="r" values="28;33;28" dur="4.5s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".6;0;.6" dur="4.5s" repeatCount="indefinite"/></circle>
+<text x="52" y="72" text-anchor="middle" font-size="26">&#9881;&#65039;</text>
+<text x="92" y="68" font-family="'Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif" font-size="17" font-weight="700" fill="#34D399" letter-spacing="1.5">DATA ENGINEER</text>
+<text x="30" y="135" font-family="'Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif" font-size="15" fill="#CBD5E1"><tspan fill="#34D399">&#9656;</tspan> Automated pipelines</text>
+<text x="30" y="165" font-family="'Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif" font-size="15" fill="#CBD5E1"><tspan fill="#34D399">&#9656;</tspan> BigQuery modelling</text>
+<text x="30" y="195" font-family="'Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif" font-size="15" fill="#CBD5E1"><tspan fill="#34D399">&#9656;</tspan> Scheduled refresh workflows</text>
+</g>
+</svg>
