@@ -4,6 +4,8 @@
 
 [<img src="assets/contacts.svg" width="100%" alt="Email: akilasubasinghe01@gmail.com · Sri Lanka"/>](mailto:akilasubasinghe01@gmail.com)
 
+<img src="assets/facts.svg" width="100%" alt="B.Com in Accountancy, 3 core roles, 12 tools, Sri Lanka based"/>
+
 </div>
 
 ## `01` &nbsp;About
