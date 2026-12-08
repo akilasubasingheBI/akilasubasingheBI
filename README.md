@@ -26,22 +26,26 @@ I'm a **Data Analyst**, **Business Analyst** and **Data Visualization** speciali
 
 <img src="assets/stack.svg" width="100%" alt="Excel, Google Sheets, SQL, Python, Power BI, Tableau, Looker Studio, BigQuery, AWS, Power Automate, VS Code, GitHub"/>
 
-## `06` &nbsp;How I Work
+## `06` &nbsp;Certifications
+
+<a href="https://coursera.org/verify/professional-cert/OGCK9PCC2I0H"><img src="assets/cert-google.svg" width="49%" alt="Google Data Analytics Professional Certificate"/></a>&nbsp;<a href="https://coursera.org/verify/professional-cert/YAV1WE9MO1F7"><img src="assets/cert-powerbi.svg" width="49%" alt="Microsoft Power BI Data Analyst Professional Certificate"/></a>
+
+## `07` &nbsp;How I Work
 
 <img src="assets/pipeline.svg" width="100%" alt="Question, data, analyse, visualise, decide"/>
 
-## `07` &nbsp;Selected Work
+## `08` &nbsp;Selected Work
 
 | Project | What it does | Built with |
 |:--|:--|:--|
 | [**Master-Production-Bom-Yield-Calculation**](https://github.com/akilasubasingheBI/Master-Production-Bom-Yield-Calculation) `FINANCE` | Production BOM and yield calculation workflow | `HTML` |
 | [**portion-yield-calculator**](https://github.com/akilasubasingheBI/portion-yield-calculator) `FINANCE` | Master Production BOM & Portion Yield Calculator | `HTML` |
 
-## `08` &nbsp;Repository Breakdown
+## `09` &nbsp;Repository Breakdown
 
 <img src="assets/repo-stats.svg" width="100%" alt="Repository breakdown by language and tool"/>
 
-## `09` &nbsp;Currently
+## `10` &nbsp;Currently
 
 `Dashboards in Power BI · Tableau · Looker Studio` &nbsp; `SQL & Python analysis` &nbsp; `Costing, BOM & yield tools` &nbsp; `Automating reports`
 
