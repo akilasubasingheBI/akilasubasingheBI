@@ -2,9 +2,7 @@
 
 <img src="assets/banner.svg" width="100%" alt="Akila Subasinghe - Data Analyst, Business Analyst and Data Visualization specialist with a B.Com in Accountancy"/>
 
-[<img src="assets/contacts.svg" width="100%" alt="Email: akilasubasinghe01@gmail.com · Sri Lanka"/>](mailto:akilasubasinghe01@gmail.com)
-
-<img src="assets/facts.svg" width="100%" alt="B.Com in Accountancy, 3 core roles, 12 tools, Sri Lanka based"/>
+<a href="mailto:akilasubasinghe01@gmail.com"><img src="assets/email.svg" height="48" alt="Email"/></a>&nbsp;<img src="assets/linkedin.svg" height="48" alt="LinkedIn"/>&nbsp;<img src="assets/location.svg" height="48" alt="Sri Lanka"/>
 
 </div>
 
