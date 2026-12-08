@@ -1,45 +1,50 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Akila Subasinghe - Finance, Data, Business Analyst and Data Engineer"/>
+<img src="assets/banner.svg" width="100%" alt="Akila Subasinghe - Data Analyst, Business Analyst and Data Visualization specialist with an Accountancy degree"/>
 
-[![Email](https://img.shields.io/badge/Email-akilasubasinghe01@gmail.com-0B0F19?style=for-the-badge&logo=gmail&logoColor=22D3EE)](mailto:akilasubasinghe01@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0B0F19?style=for-the-badge&logo=linkedin&logoColor=8B5CF6)](https://linkedin.com/in/YOUR-ID)
+[![Email](https://img.shields.io/badge/Email-akilasubasinghe01@gmail.com-0B0F19?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:akilasubasinghe01@gmail.com)
 ![Location](https://img.shields.io/badge/Sri_Lanka-0B0F19?style=for-the-badge&logo=googlemaps&logoColor=F472B6)
 
 </div>
 
 ## `01` &nbsp;About
 
-I work across the **entire data value chain**: engineer the data, analyse it, model the finances behind it, and turn it into decisions the business can act on.
+I'm a **Data Analyst**, **Business Analyst** and **Data Visualization** specialist **with a degree in Accountancy**. That's my edge: I don't only analyse numbers, I understand what they mean for costs, margins, budgets and decisions, then turn them into dashboards people trust. Supporting that: data automation and ETL pipelines & warehousing.
 
-> **Four lenses, one pipeline.** The numbers (Finance) · the patterns (Data) · the *"so what?"* (Business) · the plumbing (Engineering).
+## `02` &nbsp;Core Focus
 
-<br/>
+<img src="assets/core.svg" width="100%" alt="Data Analyst, Business Analyst and Data Visualization with their tools"/>
 
-<img src="assets/roles.svg" width="100%" alt="Four roles"/>
+## `03` &nbsp;Why Accountancy Makes Me Different
 
-## `02` &nbsp;Stack
+<img src="assets/edge.svg" width="100%" alt="Accountancy plus Data equals a finance-literate analyst"/>
 
-<img src="assets/stack.svg" width="100%" alt="Excel, Google Sheets, Python, SQL, Power BI, Tableau, Looker Studio, BigQuery, AWS, Power Automate, VS Code, GitHub"/>
+## `04` &nbsp;Supporting Skills
 
-## `03` &nbsp;How I Work
+<img src="assets/support.svg" width="100%" alt="Data automation, and ETL, pipelines and warehouse"/>
 
-<img src="assets/pipeline.svg" width="100%" alt="Sources to ingest to warehouse to model to dashboard to decisions"/>
+## `05` &nbsp;Stack
 
-## `04` &nbsp;Selected Work
+<img src="assets/stack.svg" width="100%" alt="Excel, Google Sheets, SQL, Python, Power BI, Tableau, Looker Studio, BigQuery, AWS, Power Automate, VS Code, GitHub"/>
+
+## `06` &nbsp;How I Work
+
+<img src="assets/pipeline.svg" width="100%" alt="Question, data, analyse, visualise, decide"/>
+
+## `07` &nbsp;Selected Work
 
 | Project | What it does | Built with |
 |:--|:--|:--|
-| [**Master-Production-Bom-Yield-Calculation**](https://github.com/akilasubasingheBI/Master-Production-Bom-Yield-Calculation) | Production BOM and yield calculation workflow | `HTML` |
-| [**portion-yield-calculator**](https://github.com/akilasubasingheBI/portion-yield-calculator) | Master Production BOM & Portion Yield Calculator | `HTML` |
+| [**Master-Production-Bom-Yield-Calculation**](https://github.com/akilasubasingheBI/Master-Production-Bom-Yield-Calculation) `FINANCE` | Production BOM and yield calculation workflow | `HTML` |
+| [**portion-yield-calculator**](https://github.com/akilasubasingheBI/portion-yield-calculator) `FINANCE` | Master Production BOM & Portion Yield Calculator | `HTML` |
 
-## `05` &nbsp;Repository Breakdown
+## `08` &nbsp;Repository Breakdown
 
-<img src="assets/repo-stats.svg" width="100%" alt="Repository breakdown by Excel, Power BI, Java, HTML, Automation, Python and SQL"/>
+<img src="assets/repo-stats.svg" width="100%" alt="Repository breakdown by language and tool"/>
 
-## `06` &nbsp;Currently
+## `09` &nbsp;Currently
 
-`Costing, BOM & yield tools` &nbsp; `Python · BigQuery · AWS` &nbsp; `Power BI · Tableau · Looker Studio` &nbsp; `Power Automate reporting`
+`Dashboards in Power BI · Tableau · Looker Studio` &nbsp; `SQL & Python analysis` &nbsp; `Costing, BOM & yield tools` &nbsp; `Automating reports`
 
 <br/>
 
