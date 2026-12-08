@@ -33,14 +33,9 @@ I work across the **entire data value chain**: engineer the data, analyse it, mo
 | [**Master-Production-Bom-Yield-Calculation**](https://github.com/akilasubasingheBI/Master-Production-Bom-Yield-Calculation) | Production BOM and yield calculation workflow | `HTML` |
 | [**portion-yield-calculator**](https://github.com/akilasubasingheBI/portion-yield-calculator) | Master Production BOM & Portion Yield Calculator | `HTML` |
 
-## `05` &nbsp;GitHub Snapshot
+## `05` &nbsp;Repository Breakdown
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=akilasubasingheBI&show_icons=true&hide_border=true&bg_color=0B0F19&title_color=22D3EE&icon_color=8B5CF6&text_color=CBD5E1&ring_color=F472B6&count_private=true" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akilasubasingheBI&layout=compact&hide_border=true&bg_color=0B0F19&title_color=22D3EE&text_color=CBD5E1" alt="Top languages"/>
-
-</div>
+<img src="assets/repo-stats.svg" width="100%" alt="Repository breakdown by Excel, Power BI, Java, HTML, Automation, Python and SQL"/>
 
 ## `06` &nbsp;Currently
 
