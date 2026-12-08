@@ -1,15 +1,14 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Akila Subasinghe - Data Analyst, Business Analyst and Data Visualization specialist with an Accountancy degree"/>
+<img src="assets/banner.svg" width="100%" alt="Akila Subasinghe - Data Analyst, Business Analyst and Data Visualization specialist with a B.Com in Accountancy"/>
 
-[![Email](https://img.shields.io/badge/Email-akilasubasinghe01@gmail.com-0B0F19?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:akilasubasinghe01@gmail.com)
-![Location](https://img.shields.io/badge/Sri_Lanka-0B0F19?style=for-the-badge&logo=googlemaps&logoColor=F472B6)
+[<img src="assets/contacts.svg" width="100%" alt="Email: akilasubasinghe01@gmail.com · Sri Lanka"/>](mailto:akilasubasinghe01@gmail.com)
 
 </div>
 
 ## `01` &nbsp;About
 
-I'm a **Data Analyst**, **Business Analyst** and **Data Visualization** specialist **with a degree in Accountancy**. That's my edge: I don't only analyse numbers, I understand what they mean for costs, margins, budgets and decisions, then turn them into dashboards people trust. Supporting that: data automation and ETL pipelines & warehousing.
+I'm a **Data Analyst**, **Business Analyst** and **Data Visualization** specialist **with a B.Com in Accountancy**. That's my edge: I don't only analyse numbers, I understand what they mean for costs, margins, budgets and decisions, then turn them into dashboards people trust. Supporting that: data automation and ETL pipelines & warehousing.
 
 ## `02` &nbsp;Core Focus
 
